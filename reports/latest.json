@@ -2,11 +2,9 @@
   "discovery": {
     "error": "",
     "mode": "live",
-    "source_count": 89,
+    "source_count": 88,
     "stale_outputs_removed": [
-      "subscriptions/Macao.txt",
-      "subscriptions_unfiltered/Macao.txt",
-      "subscriptions_unfiltered/Syria.txt"
+      "subscriptions_unfiltered/Egypt.txt"
     ]
   },
   "policy": {
@@ -52,12 +50,12 @@
       "accepted_before_dedup": 0,
       "code": "AL",
       "duplicates_removed": 0,
-      "fetched": 3,
+      "fetched": 2,
       "name": "Albania",
       "published": 1,
       "published_by_protocol": {},
       "rejected": {
-        "not_tls": 2,
+        "not_tls": 1,
         "shadowsocks": 1
       },
       "slug": "Albania",
@@ -65,9 +63,9 @@
       "status": "empty_after_filter",
       "unfiltered_by_protocol": {
         "ss": 1,
-        "vmess": 2
+        "vmess": 1
       },
-      "unfiltered_published": 3,
+      "unfiltered_published": 2,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": true,
       "used_previous_unfiltered_output": false
@@ -145,15 +143,15 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 35,
+      "accepted_before_dedup": 27,
       "code": "AT",
       "duplicates_removed": 1,
-      "fetched": 47,
+      "fetched": 39,
       "name": "Austria",
-      "published": 34,
+      "published": 26,
       "published_by_protocol": {
         "vless": 3,
-        "vmess": 31
+        "vmess": 23
       },
       "rejected": {
         "not_allowed_security": 1,
@@ -166,9 +164,9 @@
       "unfiltered_by_protocol": {
         "ss": 9,
         "vless": 4,
-        "vmess": 34
+        "vmess": 26
       },
-      "unfiltered_published": 47,
+      "unfiltered_published": 39,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -196,18 +194,18 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 7,
+      "accepted_before_dedup": 6,
       "code": "BE",
       "duplicates_removed": 0,
-      "fetched": 23,
+      "fetched": 21,
       "name": "Belgium",
-      "published": 7,
+      "published": 6,
       "published_by_protocol": {
         "vless": 2,
-        "vmess": 5
+        "vmess": 4
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 2,
+        "invalid_reality_missing_fingerprint": 1,
         "not_tls": 1,
         "shadowsocks": 13
       },
@@ -216,10 +214,10 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 13,
-        "vless": 4,
-        "vmess": 6
+        "vless": 3,
+        "vmess": 5
       },
-      "unfiltered_published": 23,
+      "unfiltered_published": 21,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -247,74 +245,76 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 2,
+      "accepted_before_dedup": 4,
       "code": "BA",
-      "duplicates_removed": 0,
-      "fetched": 6,
+      "duplicates_removed": 1,
+      "fetched": 9,
       "name": "Bosnia And Herzegovina",
-      "published": 2,
+      "published": 3,
       "published_by_protocol": {
+        "vless": 1,
         "vmess": 2
       },
       "rejected": {
-        "shadowsocks": 4
+        "shadowsocks": 5
       },
       "slug": "Bosnia_And_Herzegovina",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Bosnia_And_Herzegovina.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 4,
+        "ss": 5,
+        "vless": 2,
         "vmess": 2
       },
-      "unfiltered_published": 6,
+      "unfiltered_published": 9,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 86,
+      "accepted_before_dedup": 94,
       "code": "BR",
-      "duplicates_removed": 2,
-      "fetched": 214,
+      "duplicates_removed": 4,
+      "fetched": 222,
       "name": "Brazil",
-      "published": 84,
+      "published": 90,
       "published_by_protocol": {
-        "vless": 68,
-        "vmess": 16
+        "vless": 75,
+        "vmess": 15
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 14,
-        "invalid_vmess_uuid": 12,
+        "invalid_reality_missing_fingerprint": 13,
+        "invalid_vmess_uuid": 13,
         "not_allowed_security": 2,
-        "not_tls": 75,
-        "shadowsocks": 25
+        "not_tls": 74,
+        "shadowsocks": 26
       },
       "slug": "Brazil",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Brazil.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 25,
-        "vless": 86,
-        "vmess": 103
+        "ss": 26,
+        "vless": 94,
+        "vmess": 102
       },
-      "unfiltered_published": 214,
+      "unfiltered_published": 222,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 26,
+      "accepted_before_dedup": 28,
       "code": "BG",
       "duplicates_removed": 1,
-      "fetched": 35,
+      "fetched": 36,
       "name": "Bulgaria",
-      "published": 25,
+      "published": 27,
       "published_by_protocol": {
-        "vless": 13,
-        "vmess": 12
+        "vless": 14,
+        "vmess": 13
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 2,
+        "invalid_reality_missing_fingerprint": 1,
         "not_allowed_security": 1,
         "not_tls": 2,
         "shadowsocks": 2,
@@ -327,40 +327,40 @@
         "ss": 2,
         "trojan": 2,
         "vless": 17,
-        "vmess": 14
+        "vmess": 15
       },
-      "unfiltered_published": 35,
+      "unfiltered_published": 36,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 25,
+      "accepted_before_dedup": 24,
       "code": "CA",
       "duplicates_removed": 0,
-      "fetched": 121,
+      "fetched": 124,
       "name": "Canada",
-      "published": 25,
+      "published": 24,
       "published_by_protocol": {
-        "vless": 8,
+        "vless": 7,
         "vmess": 17
       },
       "rejected": {
         "not_allowed_security": 2,
-        "not_tls": 54,
-        "shadowsocks": 39,
+        "not_tls": 57,
+        "shadowsocks": 40,
         "trojan": 1
       },
       "slug": "Canada",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Canada.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 39,
+        "ss": 40,
         "trojan": 1,
-        "vless": 10,
-        "vmess": 71
+        "vless": 9,
+        "vmess": 74
       },
-      "unfiltered_published": 121,
+      "unfiltered_published": 124,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -392,29 +392,29 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 7,
+      "accepted_before_dedup": 9,
       "code": "CN",
       "duplicates_removed": 0,
-      "fetched": 133,
+      "fetched": 137,
       "name": "China",
-      "published": 7,
+      "published": 9,
       "published_by_protocol": {
-        "vless": 7
+        "vless": 9
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 10,
+        "invalid_reality_missing_fingerprint": 11,
         "not_tls": 112,
-        "shadowsocks": 4
+        "shadowsocks": 5
       },
       "slug": "China",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/China.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 4,
-        "vless": 17,
+        "ss": 5,
+        "vless": 20,
         "vmess": 112
       },
-      "unfiltered_published": 133,
+      "unfiltered_published": 137,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -442,23 +442,48 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 7,
+      "accepted_before_dedup": 10,
       "code": "CO",
       "duplicates_removed": 0,
-      "fetched": 7,
+      "fetched": 10,
       "name": "Colombia",
-      "published": 7,
+      "published": 10,
       "published_by_protocol": {
-        "vless": 1,
-        "vmess": 6
+        "vless": 2,
+        "vmess": 8
       },
       "rejected": {},
       "slug": "Colombia",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Colombia.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "vless": 1,
-        "vmess": 6
+        "vless": 2,
+        "vmess": 8
+      },
+      "unfiltered_published": 10,
+      "unfiltered_rename_failures": 0,
+      "used_previous_filtered_output": false,
+      "used_previous_unfiltered_output": false
+    },
+    {
+      "accepted_before_dedup": 4,
+      "code": "CR",
+      "duplicates_removed": 0,
+      "fetched": 7,
+      "name": "Cr",
+      "published": 4,
+      "published_by_protocol": {
+        "vmess": 4
+      },
+      "rejected": {
+        "trojan": 3
+      },
+      "slug": "Cr",
+      "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Cr.txt",
+      "status": "ok",
+      "unfiltered_by_protocol": {
+        "trojan": 3,
+        "vmess": 4
       },
       "unfiltered_published": 7,
       "unfiltered_rename_failures": 0,
@@ -466,64 +491,36 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 3,
-      "code": "CR",
-      "duplicates_removed": 0,
-      "fetched": 5,
-      "name": "Cr",
-      "published": 3,
-      "published_by_protocol": {
-        "vmess": 3
-      },
-      "rejected": {
-        "trojan": 2
-      },
-      "slug": "Cr",
-      "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Cr.txt",
-      "status": "ok",
-      "unfiltered_by_protocol": {
-        "trojan": 2,
-        "vmess": 3
-      },
-      "unfiltered_published": 5,
-      "unfiltered_rename_failures": 0,
-      "used_previous_filtered_output": false,
-      "used_previous_unfiltered_output": false
-    },
-    {
-      "accepted_before_dedup": 2,
+      "accepted_before_dedup": 0,
       "code": "HR",
       "duplicates_removed": 0,
-      "fetched": 4,
+      "fetched": 2,
       "name": "Croatia",
       "published": 2,
-      "published_by_protocol": {
-        "vless": 2
-      },
+      "published_by_protocol": {},
       "rejected": {
         "trojan": 2
       },
       "slug": "Croatia",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Croatia.txt",
-      "status": "ok",
+      "status": "empty_after_filter",
       "unfiltered_by_protocol": {
-        "trojan": 2,
-        "vless": 2
+        "trojan": 2
       },
-      "unfiltered_published": 4,
+      "unfiltered_published": 2,
       "unfiltered_rename_failures": 0,
-      "used_previous_filtered_output": false,
+      "used_previous_filtered_output": true,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 7,
+      "accepted_before_dedup": 8,
       "code": "CY",
       "duplicates_removed": 1,
-      "fetched": 14,
+      "fetched": 15,
       "name": "Cyprus",
-      "published": 6,
+      "published": 7,
       "published_by_protocol": {
-        "vless": 5,
+        "vless": 6,
         "vmess": 1
       },
       "rejected": {
@@ -535,23 +532,23 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 3,
-        "vless": 10,
+        "vless": 11,
         "vmess": 1
       },
-      "unfiltered_published": 14,
+      "unfiltered_published": 15,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 17,
+      "accepted_before_dedup": 16,
       "code": "CZ",
       "duplicates_removed": 0,
-      "fetched": 34,
+      "fetched": 33,
       "name": "Czechia",
-      "published": 17,
+      "published": 16,
       "published_by_protocol": {
-        "vless": 12,
+        "vless": 11,
         "vmess": 5
       },
       "rejected": {
@@ -564,10 +561,10 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 9,
-        "vless": 20,
+        "vless": 19,
         "vmess": 5
       },
-      "unfiltered_published": 34,
+      "unfiltered_published": 33,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -576,7 +573,7 @@
       "accepted_before_dedup": 14,
       "code": "DK",
       "duplicates_removed": 0,
-      "fetched": 30,
+      "fetched": 31,
       "name": "Denmark",
       "published": 14,
       "published_by_protocol": {
@@ -586,7 +583,7 @@
       "rejected": {
         "invalid_reality_missing_fingerprint": 1,
         "invalid_vless_uuid": 2,
-        "not_allowed_security": 2,
+        "not_allowed_security": 3,
         "shadowsocks": 11
       },
       "slug": "Denmark",
@@ -594,45 +591,23 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 11,
-        "vless": 15,
+        "vless": 16,
         "vmess": 4
       },
-      "unfiltered_published": 30,
+      "unfiltered_published": 31,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 0,
-      "code": "EG",
-      "duplicates_removed": 0,
-      "fetched": 1,
-      "name": "Egypt",
-      "published": 0,
-      "published_by_protocol": {},
-      "rejected": {
-        "not_allowed_security": 1
-      },
-      "slug": "Egypt",
-      "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Egypt.txt",
-      "status": "empty_after_filter",
-      "unfiltered_by_protocol": {
-        "vless": 1
-      },
-      "unfiltered_published": 1,
-      "unfiltered_rename_failures": 0,
-      "used_previous_filtered_output": false,
-      "used_previous_unfiltered_output": false
-    },
-    {
-      "accepted_before_dedup": 11,
+      "accepted_before_dedup": 13,
       "code": "EE",
       "duplicates_removed": 0,
-      "fetched": 13,
+      "fetched": 15,
       "name": "Estonia",
-      "published": 11,
+      "published": 13,
       "published_by_protocol": {
-        "vless": 4,
+        "vless": 6,
         "vmess": 7
       },
       "rejected": {
@@ -643,31 +618,31 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 2,
-        "vless": 4,
+        "vless": 6,
         "vmess": 7
       },
-      "unfiltered_published": 13,
+      "unfiltered_published": 15,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 57,
+      "accepted_before_dedup": 53,
       "code": "FI",
       "duplicates_removed": 2,
-      "fetched": 160,
+      "fetched": 156,
       "name": "Finland",
-      "published": 55,
+      "published": 51,
       "published_by_protocol": {
-        "vless": 41,
+        "vless": 37,
         "vmess": 14
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 13,
+        "invalid_reality_missing_fingerprint": 10,
         "invalid_vless_uuid": 4,
         "invalid_vmess_uuid": 3,
-        "not_allowed_security": 15,
-        "not_tls": 41,
+        "not_allowed_security": 17,
+        "not_tls": 42,
         "shadowsocks": 19,
         "trojan": 8
       },
@@ -677,43 +652,43 @@
       "unfiltered_by_protocol": {
         "ss": 19,
         "trojan": 8,
-        "vless": 75,
-        "vmess": 58
+        "vless": 70,
+        "vmess": 59
       },
-      "unfiltered_published": 160,
+      "unfiltered_published": 156,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 118,
+      "accepted_before_dedup": 116,
       "code": "FR",
-      "duplicates_removed": 1,
-      "fetched": 405,
+      "duplicates_removed": 2,
+      "fetched": 419,
       "name": "France",
-      "published": 117,
+      "published": 114,
       "published_by_protocol": {
         "vless": 63,
-        "vmess": 54
+        "vmess": 51
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 19,
-        "invalid_vless_uuid": 2,
-        "not_allowed_security": 48,
-        "not_tls": 134,
-        "shadowsocks": 76,
-        "trojan": 8
+        "invalid_reality_missing_fingerprint": 22,
+        "invalid_vless_uuid": 5,
+        "not_allowed_security": 53,
+        "not_tls": 137,
+        "shadowsocks": 77,
+        "trojan": 9
       },
       "slug": "France",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/France.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 76,
-        "trojan": 8,
-        "vless": 133,
-        "vmess": 188
+        "ss": 77,
+        "trojan": 9,
+        "vless": 144,
+        "vmess": 189
       },
-      "unfiltered_published": 405,
+      "unfiltered_published": 419,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -741,49 +716,49 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 232,
+      "accepted_before_dedup": 230,
       "code": "DE",
-      "duplicates_removed": 7,
-      "fetched": 849,
+      "duplicates_removed": 6,
+      "fetched": 854,
       "name": "Germany",
-      "published": 225,
+      "published": 224,
       "published_by_protocol": {
         "vless": 133,
-        "vmess": 92
+        "vmess": 91
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 36,
+        "invalid_reality_missing_fingerprint": 40,
         "invalid_vless_uuid": 8,
         "invalid_vmess_uuid": 2,
         "legacy_vmess_alter_id": 1,
-        "not_allowed_security": 56,
-        "not_tls": 331,
-        "shadowsocks": 161,
-        "trojan": 22
+        "not_allowed_security": 63,
+        "not_tls": 324,
+        "shadowsocks": 163,
+        "trojan": 23
       },
       "slug": "Germany",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Germany.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 161,
-        "trojan": 22,
-        "vless": 240,
-        "vmess": 426
+        "ss": 163,
+        "trojan": 23,
+        "vless": 248,
+        "vmess": 420
       },
-      "unfiltered_published": 849,
+      "unfiltered_published": 854,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 4,
+      "accepted_before_dedup": 3,
       "code": "GR",
       "duplicates_removed": 0,
-      "fetched": 6,
+      "fetched": 5,
       "name": "Greece",
-      "published": 4,
+      "published": 3,
       "published_by_protocol": {
-        "vless": 4
+        "vless": 3
       },
       "rejected": {
         "shadowsocks": 2
@@ -793,9 +768,9 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 2,
-        "vless": 4
+        "vless": 3
       },
-      "unfiltered_published": 6,
+      "unfiltered_published": 5,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -823,10 +798,10 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 91,
+      "accepted_before_dedup": 90,
       "code": "HK",
-      "duplicates_removed": 1,
-      "fetched": 170,
+      "duplicates_removed": 0,
+      "fetched": 173,
       "name": "Hong Kong",
       "published": 90,
       "published_by_protocol": {
@@ -835,21 +810,21 @@
       },
       "rejected": {
         "invalid_vmess_uuid": 1,
-        "not_allowed_security": 4,
-        "not_tls": 51,
-        "shadowsocks": 8,
-        "trojan": 15
+        "not_allowed_security": 6,
+        "not_tls": 55,
+        "shadowsocks": 7,
+        "trojan": 14
       },
       "slug": "Hong_Kong",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Hong_Kong.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 8,
-        "trojan": 15,
-        "vless": 15,
-        "vmess": 132
+        "ss": 7,
+        "trojan": 14,
+        "vless": 16,
+        "vmess": 136
       },
-      "unfiltered_published": 170,
+      "unfiltered_published": 173,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -885,7 +860,7 @@
       "accepted_before_dedup": 14,
       "code": "IN",
       "duplicates_removed": 0,
-      "fetched": 48,
+      "fetched": 46,
       "name": "India",
       "published": 14,
       "published_by_protocol": {
@@ -894,7 +869,7 @@
       },
       "rejected": {
         "not_allowed_security": 4,
-        "not_tls": 24,
+        "not_tls": 22,
         "shadowsocks": 6
       },
       "slug": "India",
@@ -903,9 +878,9 @@
       "unfiltered_by_protocol": {
         "ss": 6,
         "vless": 12,
-        "vmess": 30
+        "vmess": 28
       },
-      "unfiltered_published": 48,
+      "unfiltered_published": 46,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -960,15 +935,15 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 21,
+      "accepted_before_dedup": 28,
       "code": "IR",
       "duplicates_removed": 0,
-      "fetched": 161,
+      "fetched": 169,
       "name": "Iran",
-      "published": 21,
+      "published": 28,
       "published_by_protocol": {
-        "vless": 9,
-        "vmess": 12
+        "vless": 15,
+        "vmess": 13
       },
       "rejected": {
         "invalid_http_header_host": 3,
@@ -976,31 +951,31 @@
         "invalid_vless_uuid": 2,
         "invalid_vmess_uuid": 3,
         "not_allowed_security": 27,
-        "not_tls": 96,
-        "shadowsocks": 8
+        "not_tls": 95,
+        "shadowsocks": 10
       },
       "slug": "Iran",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Iran.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 8,
-        "vless": 39,
+        "ss": 10,
+        "vless": 45,
         "vmess": 114
       },
-      "unfiltered_published": 161,
+      "unfiltered_published": 169,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 8,
+      "accepted_before_dedup": 10,
       "code": "IQ",
-      "duplicates_removed": 0,
-      "fetched": 11,
+      "duplicates_removed": 1,
+      "fetched": 13,
       "name": "Iraq",
-      "published": 8,
+      "published": 9,
       "published_by_protocol": {
-        "vless": 8
+        "vless": 9
       },
       "rejected": {
         "invalid_reality_missing_fingerprint": 1,
@@ -1011,56 +986,57 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 2,
-        "vless": 9
+        "vless": 11
       },
-      "unfiltered_published": 11,
+      "unfiltered_published": 13,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 20,
+      "accepted_before_dedup": 22,
       "code": "IE",
       "duplicates_removed": 0,
-      "fetched": 86,
+      "fetched": 88,
       "name": "Ireland",
-      "published": 20,
+      "published": 22,
       "published_by_protocol": {
-        "vless": 17,
-        "vmess": 3
+        "vless": 20,
+        "vmess": 2
       },
       "rejected": {
         "invalid_reality_missing_fingerprint": 5,
-        "not_tls": 6,
-        "shadowsocks": 54,
+        "malformed": 1,
+        "not_tls": 7,
+        "shadowsocks": 52,
         "trojan": 1
       },
       "slug": "Ireland",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Ireland.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 54,
+        "ss": 52,
         "trojan": 1,
-        "vless": 22,
+        "vless": 26,
         "vmess": 9
       },
-      "unfiltered_published": 86,
+      "unfiltered_published": 88,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 4,
+      "accepted_before_dedup": 10,
       "code": "IL",
       "duplicates_removed": 0,
-      "fetched": 12,
+      "fetched": 17,
       "name": "Israel",
-      "published": 4,
+      "published": 10,
       "published_by_protocol": {
-        "vless": 4
+        "vless": 10
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 4,
+        "invalid_reality_missing_fingerprint": 3,
         "shadowsocks": 4
       },
       "slug": "Israel",
@@ -1068,21 +1044,22 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 4,
-        "vless": 8
+        "vless": 13
       },
-      "unfiltered_published": 12,
+      "unfiltered_published": 17,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 5,
+      "accepted_before_dedup": 12,
       "code": "IT",
       "duplicates_removed": 0,
-      "fetched": 16,
+      "fetched": 23,
       "name": "Italy",
-      "published": 5,
+      "published": 12,
       "published_by_protocol": {
+        "vless": 7,
         "vmess": 5
       },
       "rejected": {
@@ -1096,56 +1073,56 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 6,
-        "vless": 3,
+        "vless": 10,
         "vmess": 7
       },
-      "unfiltered_published": 16,
+      "unfiltered_published": 23,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 21,
+      "accepted_before_dedup": 20,
       "code": "JP",
       "duplicates_removed": 1,
-      "fetched": 174,
+      "fetched": 169,
       "name": "Japan",
-      "published": 20,
+      "published": 19,
       "published_by_protocol": {
-        "vless": 12,
+        "vless": 11,
         "vmess": 8
       },
       "rejected": {
         "invalid_reality_missing_fingerprint": 9,
         "invalid_reality_missing_server_name": 2,
-        "not_allowed_security": 7,
-        "not_tls": 40,
-        "shadowsocks": 93,
+        "not_allowed_security": 8,
+        "not_tls": 39,
+        "shadowsocks": 89,
         "trojan": 2
       },
       "slug": "Japan",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Japan.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 93,
+        "ss": 89,
         "trojan": 2,
         "vless": 31,
-        "vmess": 48
+        "vmess": 47
       },
-      "unfiltered_published": 174,
+      "unfiltered_published": 169,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 37,
+      "accepted_before_dedup": 31,
       "code": "KZ",
-      "duplicates_removed": 1,
-      "fetched": 52,
+      "duplicates_removed": 0,
+      "fetched": 46,
       "name": "Kazakhstan",
-      "published": 36,
+      "published": 31,
       "published_by_protocol": {
-        "vless": 36
+        "vless": 31
       },
       "rejected": {
         "invalid_vless_uuid": 1,
@@ -1157,10 +1134,10 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 3,
-        "vless": 38,
+        "vless": 32,
         "vmess": 11
       },
-      "unfiltered_published": 52,
+      "unfiltered_published": 46,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -1241,18 +1218,18 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 17,
+      "accepted_before_dedup": 16,
       "code": "LT",
       "duplicates_removed": 2,
-      "fetched": 49,
+      "fetched": 46,
       "name": "Lithuania",
-      "published": 15,
+      "published": 14,
       "published_by_protocol": {
         "vless": 10,
-        "vmess": 5
+        "vmess": 4
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 9,
+        "invalid_reality_missing_fingerprint": 7,
         "not_allowed_security": 11,
         "not_tls": 1,
         "shadowsocks": 11
@@ -1262,10 +1239,10 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 11,
-        "vless": 32,
-        "vmess": 6
+        "vless": 30,
+        "vmess": 5
       },
-      "unfiltered_published": 49,
+      "unfiltered_published": 46,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -1304,7 +1281,7 @@
       "accepted_before_dedup": 2,
       "code": "MY",
       "duplicates_removed": 0,
-      "fetched": 15,
+      "fetched": 16,
       "name": "Malaysia",
       "published": 2,
       "published_by_protocol": {
@@ -1312,55 +1289,54 @@
       },
       "rejected": {
         "not_tls": 10,
-        "shadowsocks": 3
+        "shadowsocks": 3,
+        "trojan": 1
       },
       "slug": "Malaysia",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Malaysia.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 3,
+        "trojan": 1,
         "vless": 2,
         "vmess": 10
       },
-      "unfiltered_published": 15,
+      "unfiltered_published": 16,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 2,
+      "accepted_before_dedup": 1,
       "code": "MT",
-      "duplicates_removed": 1,
-      "fetched": 3,
+      "duplicates_removed": 0,
+      "fetched": 1,
       "name": "Malta",
       "published": 1,
       "published_by_protocol": {
         "vless": 1
       },
-      "rejected": {
-        "shadowsocks": 1
-      },
+      "rejected": {},
       "slug": "Malta",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Malta.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 1,
-        "vless": 2
+        "vless": 1
       },
-      "unfiltered_published": 3,
+      "unfiltered_published": 1,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 8,
+      "accepted_before_dedup": 6,
       "code": "MU",
       "duplicates_removed": 0,
-      "fetched": 10,
+      "fetched": 8,
       "name": "Mauritius",
-      "published": 8,
+      "published": 6,
       "published_by_protocol": {
-        "vless": 8
+        "vless": 6
       },
       "rejected": {
         "invalid_reality_missing_fingerprint": 1,
@@ -1371,9 +1347,9 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 1,
-        "vless": 9
+        "vless": 7
       },
-      "unfiltered_published": 10,
+      "unfiltered_published": 8,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -1408,14 +1384,14 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 7,
+      "accepted_before_dedup": 9,
       "code": "MD",
       "duplicates_removed": 0,
-      "fetched": 9,
+      "fetched": 11,
       "name": "Moldova",
-      "published": 7,
+      "published": 9,
       "published_by_protocol": {
-        "vless": 7
+        "vless": 9
       },
       "rejected": {
         "shadowsocks": 2
@@ -1425,9 +1401,9 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 2,
-        "vless": 7
+        "vless": 9
       },
-      "unfiltered_published": 9,
+      "unfiltered_published": 11,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -1455,24 +1431,21 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 4,
+      "accepted_before_dedup": 5,
       "code": "NE",
-      "duplicates_removed": 1,
+      "duplicates_removed": 0,
       "fetched": 5,
       "name": "Niger",
-      "published": 3,
+      "published": 5,
       "published_by_protocol": {
-        "vless": 3
+        "vless": 5
       },
-      "rejected": {
-        "shadowsocks": 1
-      },
+      "rejected": {},
       "slug": "Niger",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Niger.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 1,
-        "vless": 4
+        "vless": 5
       },
       "unfiltered_published": 5,
       "unfiltered_rename_failures": 0,
@@ -1502,23 +1475,25 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 1,
+      "accepted_before_dedup": 2,
       "code": "NL",
       "duplicates_removed": 0,
-      "fetched": 1,
+      "fetched": 3,
       "name": "Nl",
-      "published": 1,
+      "published": 2,
       "published_by_protocol": {
-        "vless": 1
+        "vless": 2
       },
-      "rejected": {},
+      "rejected": {
+        "not_allowed_security": 1
+      },
       "slug": "Nl",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Nl.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "vless": 1
+        "vless": 3
       },
-      "unfiltered_published": 1,
+      "unfiltered_published": 3,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -1577,24 +1552,22 @@
       "accepted_before_dedup": 4,
       "code": "PK",
       "duplicates_removed": 0,
-      "fetched": 5,
+      "fetched": 4,
       "name": "Pakistan",
       "published": 4,
       "published_by_protocol": {
         "vless": 1,
         "vmess": 3
       },
-      "rejected": {
-        "invalid_reality_missing_fingerprint": 1
-      },
+      "rejected": {},
       "slug": "Pakistan",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Pakistan.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "vless": 2,
+        "vless": 1,
         "vmess": 3
       },
-      "unfiltered_published": 5,
+      "unfiltered_published": 4,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -1603,20 +1576,20 @@
       "accepted_before_dedup": 0,
       "code": "PH",
       "duplicates_removed": 0,
-      "fetched": 5,
+      "fetched": 4,
       "name": "Philippines",
       "published": 1,
       "published_by_protocol": {},
       "rejected": {
-        "not_tls": 5
+        "not_tls": 4
       },
       "slug": "Philippines",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Philippines.txt",
       "status": "empty_after_filter",
       "unfiltered_by_protocol": {
-        "vmess": 5
+        "vmess": 4
       },
-      "unfiltered_published": 5,
+      "unfiltered_published": 4,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": true,
       "used_previous_unfiltered_output": false
@@ -1634,18 +1607,18 @@
       "rejected": {
         "invalid_reality_missing_fingerprint": 1,
         "invalid_vmess_uuid": 1,
-        "not_allowed_security": 5,
+        "not_allowed_security": 4,
         "not_tls": 7,
         "shadowsocks": 13,
-        "trojan": 1
+        "trojan": 2
       },
       "slug": "Poland",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Poland.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 13,
-        "trojan": 1,
-        "vless": 17,
+        "trojan": 2,
+        "vless": 16,
         "vmess": 8
       },
       "unfiltered_published": 39,
@@ -1705,35 +1678,33 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 159,
+      "accepted_before_dedup": 153,
       "code": "RU",
-      "duplicates_removed": 4,
-      "fetched": 226,
+      "duplicates_removed": 3,
+      "fetched": 216,
       "name": "Russia",
-      "published": 155,
+      "published": 150,
       "published_by_protocol": {
-        "vless": 141,
-        "vmess": 14
+        "vless": 137,
+        "vmess": 13
       },
       "rejected": {
         "invalid_reality_missing_fingerprint": 20,
         "invalid_reality_missing_server_name": 1,
         "invalid_vless_uuid": 1,
         "not_allowed_security": 8,
-        "not_tls": 9,
-        "shadowsocks": 27,
-        "trojan": 1
+        "not_tls": 8,
+        "shadowsocks": 25
       },
       "slug": "Russia",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Russia.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 27,
-        "trojan": 1,
-        "vless": 175,
-        "vmess": 23
+        "ss": 25,
+        "vless": 170,
+        "vmess": 21
       },
-      "unfiltered_published": 226,
+      "unfiltered_published": 216,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -1788,33 +1759,33 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 33,
+      "accepted_before_dedup": 27,
       "code": "SC",
-      "duplicates_removed": 1,
-      "fetched": 55,
+      "duplicates_removed": 0,
+      "fetched": 39,
       "name": "Seychelles",
-      "published": 32,
+      "published": 27,
       "published_by_protocol": {
-        "vless": 32
+        "vless": 27
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 7,
+        "invalid_reality_missing_fingerprint": 2,
         "invalid_vless_uuid": 1,
-        "not_allowed_security": 5,
+        "not_allowed_security": 4,
         "not_tls": 1,
-        "shadowsocks": 5,
+        "shadowsocks": 1,
         "trojan": 3
       },
       "slug": "Seychelles",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Seychelles.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 5,
+        "ss": 1,
         "trojan": 3,
-        "vless": 46,
+        "vless": 34,
         "vmess": 1
       },
-      "unfiltered_published": 55,
+      "unfiltered_published": 39,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -1846,72 +1817,69 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 51,
+      "accepted_before_dedup": 49,
       "code": "SG",
-      "duplicates_removed": 2,
-      "fetched": 138,
+      "duplicates_removed": 1,
+      "fetched": 140,
       "name": "Singapore",
-      "published": 49,
+      "published": 48,
       "published_by_protocol": {
-        "vless": 26,
-        "vmess": 23
+        "vless": 24,
+        "vmess": 24
       },
       "rejected": {
         "invalid_reality_missing_fingerprint": 6,
         "invalid_vmess_uuid": 1,
         "not_allowed_security": 1,
-        "not_tls": 35,
+        "not_tls": 37,
         "shadowsocks": 39,
-        "trojan": 5
+        "trojan": 7
       },
       "slug": "Singapore",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Singapore.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 39,
-        "trojan": 5,
-        "vless": 35,
-        "vmess": 59
+        "trojan": 7,
+        "vless": 32,
+        "vmess": 62
       },
-      "unfiltered_published": 138,
+      "unfiltered_published": 140,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 1,
+      "accepted_before_dedup": 0,
       "code": "SK",
       "duplicates_removed": 0,
-      "fetched": 2,
+      "fetched": 1,
       "name": "Slovakia",
       "published": 1,
-      "published_by_protocol": {
-        "vless": 1
-      },
+      "published_by_protocol": {},
       "rejected": {
         "shadowsocks": 1
       },
       "slug": "Slovakia",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Slovakia.txt",
-      "status": "ok",
+      "status": "empty_after_filter",
       "unfiltered_by_protocol": {
-        "ss": 1,
-        "vless": 1
+        "ss": 1
       },
-      "unfiltered_published": 2,
+      "unfiltered_published": 1,
       "unfiltered_rename_failures": 0,
-      "used_previous_filtered_output": false,
+      "used_previous_filtered_output": true,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 3,
+      "accepted_before_dedup": 5,
       "code": "SI",
       "duplicates_removed": 0,
-      "fetched": 5,
+      "fetched": 7,
       "name": "Slovenia",
-      "published": 3,
+      "published": 5,
       "published_by_protocol": {
-        "vless": 3
+        "vless": 5
       },
       "rejected": {
         "not_allowed_security": 1,
@@ -1922,164 +1890,164 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 1,
-        "vless": 4
+        "vless": 6
       },
-      "unfiltered_published": 5,
-      "unfiltered_rename_failures": 0,
-      "used_previous_filtered_output": false,
-      "used_previous_unfiltered_output": false
-    },
-    {
-      "accepted_before_dedup": 11,
-      "code": "ZA",
-      "duplicates_removed": 0,
-      "fetched": 31,
-      "name": "South Africa",
-      "published": 11,
-      "published_by_protocol": {
-        "vless": 10,
-        "vmess": 1
-      },
-      "rejected": {
-        "invalid_reality_missing_fingerprint": 1,
-        "not_allowed_security": 2,
-        "not_tls": 1,
-        "shadowsocks": 16
-      },
-      "slug": "South_Africa",
-      "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/South_Africa.txt",
-      "status": "ok",
-      "unfiltered_by_protocol": {
-        "ss": 16,
-        "vless": 13,
-        "vmess": 2
-      },
-      "unfiltered_published": 31,
-      "unfiltered_rename_failures": 0,
-      "used_previous_filtered_output": false,
-      "used_previous_unfiltered_output": false
-    },
-    {
-      "accepted_before_dedup": 6,
-      "code": "KR",
-      "duplicates_removed": 1,
-      "fetched": 48,
-      "name": "South Korea",
-      "published": 5,
-      "published_by_protocol": {
-        "vless": 4,
-        "vmess": 1
-      },
-      "rejected": {
-        "legacy_vmess_alter_id": 3,
-        "not_allowed_security": 1,
-        "not_tls": 25,
-        "shadowsocks": 12,
-        "trojan": 1
-      },
-      "slug": "South_Korea",
-      "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/South_Korea.txt",
-      "status": "ok",
-      "unfiltered_by_protocol": {
-        "ss": 12,
-        "trojan": 1,
-        "vless": 6,
-        "vmess": 29
-      },
-      "unfiltered_published": 48,
+      "unfiltered_published": 7,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
       "accepted_before_dedup": 9,
-      "code": "ES",
+      "code": "ZA",
       "duplicates_removed": 0,
-      "fetched": 32,
-      "name": "Spain",
+      "fetched": 27,
+      "name": "South Africa",
       "published": 9,
       "published_by_protocol": {
+        "vless": 8,
+        "vmess": 1
+      },
+      "rejected": {
+        "invalid_reality_missing_fingerprint": 1,
+        "not_allowed_security": 2,
+        "not_tls": 1,
+        "shadowsocks": 14
+      },
+      "slug": "South_Africa",
+      "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/South_Africa.txt",
+      "status": "ok",
+      "unfiltered_by_protocol": {
+        "ss": 14,
+        "vless": 11,
+        "vmess": 2
+      },
+      "unfiltered_published": 27,
+      "unfiltered_rename_failures": 0,
+      "used_previous_filtered_output": false,
+      "used_previous_unfiltered_output": false
+    },
+    {
+      "accepted_before_dedup": 7,
+      "code": "KR",
+      "duplicates_removed": 1,
+      "fetched": 49,
+      "name": "South Korea",
+      "published": 6,
+      "published_by_protocol": {
+        "vless": 5,
+        "vmess": 1
+      },
+      "rejected": {
+        "legacy_vmess_alter_id": 3,
+        "not_allowed_security": 1,
+        "not_tls": 26,
+        "shadowsocks": 11,
+        "trojan": 1
+      },
+      "slug": "South_Korea",
+      "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/South_Korea.txt",
+      "status": "ok",
+      "unfiltered_by_protocol": {
+        "ss": 11,
+        "trojan": 1,
         "vless": 7,
+        "vmess": 30
+      },
+      "unfiltered_published": 49,
+      "unfiltered_rename_failures": 0,
+      "used_previous_filtered_output": false,
+      "used_previous_unfiltered_output": false
+    },
+    {
+      "accepted_before_dedup": 16,
+      "code": "ES",
+      "duplicates_removed": 0,
+      "fetched": 38,
+      "name": "Spain",
+      "published": 16,
+      "published_by_protocol": {
+        "vless": 14,
         "vmess": 2
       },
       "rejected": {
         "invalid_reality_missing_fingerprint": 1,
         "not_tls": 2,
-        "shadowsocks": 19,
-        "trojan": 1
+        "shadowsocks": 16,
+        "trojan": 3
       },
       "slug": "Spain",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Spain.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 19,
-        "trojan": 1,
-        "vless": 8,
+        "ss": 16,
+        "trojan": 3,
+        "vless": 15,
         "vmess": 4
       },
-      "unfiltered_published": 32,
+      "unfiltered_published": 38,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 41,
+      "accepted_before_dedup": 39,
       "code": "SE",
-      "duplicates_removed": 2,
-      "fetched": 80,
+      "duplicates_removed": 1,
+      "fetched": 74,
       "name": "Sweden",
-      "published": 39,
+      "published": 38,
       "published_by_protocol": {
-        "vless": 17,
-        "vmess": 22
+        "vless": 15,
+        "vmess": 23
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 9,
+        "invalid_reality_missing_fingerprint": 6,
         "invalid_vless_uuid": 8,
         "not_allowed_security": 7,
         "not_tls": 4,
-        "shadowsocks": 11
+        "shadowsocks": 10
       },
       "slug": "Sweden",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Sweden.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 11,
-        "vless": 43,
-        "vmess": 26
+        "ss": 10,
+        "vless": 37,
+        "vmess": 27
       },
-      "unfiltered_published": 80,
+      "unfiltered_published": 74,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 27,
+      "accepted_before_dedup": 28,
       "code": "CH",
       "duplicates_removed": 0,
-      "fetched": 72,
+      "fetched": 74,
       "name": "Switzerland",
-      "published": 27,
+      "published": 28,
       "published_by_protocol": {
-        "vless": 20,
+        "vless": 21,
         "vmess": 7
       },
       "rejected": {
         "invalid_reality_missing_fingerprint": 18,
         "not_tls": 5,
-        "shadowsocks": 19,
+        "shadowsocks": 20,
         "trojan": 3
       },
       "slug": "Switzerland",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Switzerland.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 19,
+        "ss": 20,
         "trojan": 3,
-        "vless": 38,
+        "vless": 39,
         "vmess": 12
       },
-      "unfiltered_published": 72,
+      "unfiltered_published": 74,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -2113,18 +2081,18 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 3,
+      "accepted_before_dedup": 2,
       "code": "TH",
       "duplicates_removed": 0,
       "fetched": 18,
       "name": "Thailand",
-      "published": 3,
+      "published": 2,
       "published_by_protocol": {
-        "vmess": 3
+        "vmess": 2
       },
       "rejected": {
         "not_allowed_security": 4,
-        "not_tls": 8,
+        "not_tls": 9,
         "shadowsocks": 3
       },
       "slug": "Thailand",
@@ -2141,33 +2109,33 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 186,
+      "accepted_before_dedup": 185,
       "code": "THE_NETHERLANDS",
       "duplicates_removed": 2,
       "fetched": 365,
       "name": "The Netherlands",
-      "published": 184,
+      "published": 183,
       "published_by_protocol": {
-        "vless": 112,
-        "vmess": 72
+        "vless": 113,
+        "vmess": 70
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 51,
+        "invalid_reality_missing_fingerprint": 52,
         "invalid_vless_uuid": 1,
         "legacy_vmess_alter_id": 4,
-        "not_allowed_security": 24,
+        "not_allowed_security": 26,
         "not_tls": 25,
-        "shadowsocks": 72,
+        "shadowsocks": 70,
         "trojan": 2
       },
       "slug": "The_Netherlands",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/The_Netherlands.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 72,
+        "ss": 70,
         "trojan": 2,
-        "vless": 190,
-        "vmess": 101
+        "vless": 194,
+        "vmess": 99
       },
       "unfiltered_published": 365,
       "unfiltered_rename_failures": 0,
@@ -2178,20 +2146,20 @@
       "accepted_before_dedup": 0,
       "code": "TR",
       "duplicates_removed": 0,
-      "fetched": 4,
+      "fetched": 3,
       "name": "Tr",
       "published": 0,
       "published_by_protocol": {},
       "rejected": {
-        "not_tls": 4
+        "not_tls": 3
       },
       "slug": "Tr",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Tr.txt",
       "status": "empty_after_filter",
       "unfiltered_by_protocol": {
-        "vmess": 4
+        "vmess": 3
       },
-      "unfiltered_published": 4,
+      "unfiltered_published": 3,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -2216,19 +2184,19 @@
       "used_previous_unfiltered_output": true
     },
     {
-      "accepted_before_dedup": 2,
+      "accepted_before_dedup": 5,
       "code": "UA",
       "duplicates_removed": 0,
-      "fetched": 16,
+      "fetched": 20,
       "name": "Ukraine",
-      "published": 2,
+      "published": 5,
       "published_by_protocol": {
-        "vless": 2
+        "vless": 5
       },
       "rejected": {
         "invalid_reality_missing_fingerprint": 4,
         "not_allowed_security": 1,
-        "not_tls": 2,
+        "not_tls": 3,
         "shadowsocks": 7
       },
       "slug": "Ukraine",
@@ -2236,23 +2204,23 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 7,
-        "vless": 7,
-        "vmess": 2
+        "vless": 10,
+        "vmess": 3
       },
-      "unfiltered_published": 16,
+      "unfiltered_published": 20,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 22,
+      "accepted_before_dedup": 26,
       "code": "AE",
       "duplicates_removed": 0,
-      "fetched": 52,
+      "fetched": 56,
       "name": "United Arab Emirates",
-      "published": 22,
+      "published": 26,
       "published_by_protocol": {
-        "vless": 16,
+        "vless": 20,
         "vmess": 6
       },
       "rejected": {
@@ -2268,69 +2236,68 @@
       "unfiltered_by_protocol": {
         "ss": 7,
         "trojan": 7,
-        "vless": 20,
+        "vless": 24,
         "vmess": 18
       },
-      "unfiltered_published": 52,
+      "unfiltered_published": 56,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 159,
+      "accepted_before_dedup": 155,
       "code": "GB",
-      "duplicates_removed": 6,
-      "fetched": 535,
+      "duplicates_removed": 8,
+      "fetched": 544,
       "name": "United Kingdom",
-      "published": 153,
+      "published": 147,
       "published_by_protocol": {
-        "vless": 116,
-        "vmess": 37
+        "vless": 109,
+        "vmess": 38
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 40,
+        "invalid_reality_missing_fingerprint": 41,
         "invalid_vless_uuid": 3,
         "invalid_vmess_uuid": 2,
-        "not_allowed_security": 56,
-        "not_tls": 62,
-        "shadowsocks": 211,
-        "trojan": 2
+        "not_allowed_security": 55,
+        "not_tls": 65,
+        "shadowsocks": 220,
+        "trojan": 3
       },
       "slug": "United_Kingdom",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/United_Kingdom.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 211,
-        "trojan": 2,
-        "vless": 221,
-        "vmess": 101
+        "ss": 220,
+        "trojan": 3,
+        "vless": 216,
+        "vmess": 105
       },
-      "unfiltered_published": 535,
+      "unfiltered_published": 544,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 906,
+      "accepted_before_dedup": 922,
       "code": "US",
-      "duplicates_removed": 13,
-      "fetched": 1979,
+      "duplicates_removed": 20,
+      "fetched": 2038,
       "name": "United States",
-      "published": 893,
+      "published": 902,
       "published_by_protocol": {
-        "vless": 567,
-        "vmess": 326
+        "vless": 593,
+        "vmess": 309
       },
       "rejected": {
-        "invalid_http_header_host": 2,
-        "invalid_reality_missing_fingerprint": 130,
+        "invalid_reality_missing_fingerprint": 125,
         "invalid_reality_missing_server_name": 2,
         "invalid_vless_uuid": 17,
-        "invalid_vmess_uuid": 12,
-        "legacy_vmess_alter_id": 14,
+        "invalid_vmess_uuid": 14,
+        "legacy_vmess_alter_id": 15,
         "not_allowed_security": 67,
-        "not_tls": 504,
-        "shadowsocks": 244,
+        "not_tls": 534,
+        "shadowsocks": 261,
         "trojan": 80,
         "unsupported_verifier_transport": 1
       },
@@ -2338,85 +2305,85 @@
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/United_States.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 244,
+        "ss": 261,
         "trojan": 80,
-        "vless": 798,
-        "vmess": 857
+        "vless": 824,
+        "vmess": 873
       },
-      "unfiltered_published": 1979,
+      "unfiltered_published": 2038,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 2654,
+      "accepted_before_dedup": 2890,
       "code": "UNKNOWN",
-      "duplicates_removed": 41,
-      "fetched": 5053,
+      "duplicates_removed": 44,
+      "fetched": 5296,
       "name": "Unknown",
-      "published": 2613,
+      "published": 2846,
       "published_by_protocol": {
-        "vless": 1561,
-        "vmess": 1052
+        "vless": 1796,
+        "vmess": 1050
       },
       "rejected": {
-        "invalid_reality_missing_fingerprint": 60,
+        "invalid_reality_missing_fingerprint": 59,
         "invalid_reality_missing_server_name": 11,
-        "invalid_vision_transport": 4,
+        "invalid_vision_transport": 8,
         "invalid_vless_uuid": 15,
-        "invalid_vmess_uuid": 10,
-        "invalid_xhttp_extra": 4,
+        "invalid_vmess_uuid": 9,
+        "invalid_xhttp_extra": 3,
         "legacy_vmess_alter_id": 38,
         "malformed": 2,
-        "not_allowed_security": 349,
-        "not_tls": 1407,
-        "shadowsocks": 419,
-        "trojan": 79,
+        "not_allowed_security": 351,
+        "not_tls": 1402,
+        "shadowsocks": 421,
+        "trojan": 86,
         "unsupported_verifier_transport": 1
       },
       "slug": "Unknown",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Unknown.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 419,
-        "trojan": 79,
-        "vless": 2030,
-        "vmess": 2525
+        "ss": 421,
+        "trojan": 86,
+        "vless": 2271,
+        "vmess": 2518
       },
-      "unfiltered_published": 5053,
+      "unfiltered_published": 5296,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 834,
+      "accepted_before_dedup": 909,
       "code": "US",
-      "duplicates_removed": 9,
-      "fetched": 1400,
+      "duplicates_removed": 10,
+      "fetched": 1467,
       "name": "Us",
-      "published": 825,
+      "published": 899,
       "published_by_protocol": {
-        "vless": 528,
-        "vmess": 297
+        "vless": 600,
+        "vmess": 299
       },
       "rejected": {
         "invalid_vless_uuid": 3,
         "invalid_vmess_uuid": 7,
-        "not_allowed_security": 142,
-        "not_tls": 281,
-        "shadowsocks": 45,
+        "not_allowed_security": 141,
+        "not_tls": 282,
+        "shadowsocks": 37,
         "trojan": 88
       },
       "slug": "Us",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Us.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "ss": 45,
+        "ss": 37,
         "trojan": 88,
-        "vless": 677,
-        "vmess": 590
+        "vless": 748,
+        "vmess": 594
       },
-      "unfiltered_published": 1400,
+      "unfiltered_published": 1467,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -2444,23 +2411,23 @@
       "used_previous_unfiltered_output": false
     },
     {
-      "accepted_before_dedup": 1,
+      "accepted_before_dedup": 2,
       "code": "VE",
       "duplicates_removed": 0,
-      "fetched": 1,
+      "fetched": 2,
       "name": "Venezuela",
-      "published": 1,
+      "published": 2,
       "published_by_protocol": {
-        "vless": 1
+        "vless": 2
       },
       "rejected": {},
       "slug": "Venezuela",
       "source_url": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Venezuela.txt",
       "status": "ok",
       "unfiltered_by_protocol": {
-        "vless": 1
+        "vless": 2
       },
-      "unfiltered_published": 1,
+      "unfiltered_published": 2,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
@@ -2469,7 +2436,7 @@
       "accepted_before_dedup": 1,
       "code": "VN",
       "duplicates_removed": 0,
-      "fetched": 7,
+      "fetched": 6,
       "name": "Vietnam",
       "published": 1,
       "published_by_protocol": {
@@ -2477,7 +2444,6 @@
       },
       "rejected": {
         "invalid_http_header_host": 2,
-        "not_allowed_security": 1,
         "not_tls": 1,
         "shadowsocks": 2
       },
@@ -2486,47 +2452,47 @@
       "status": "ok",
       "unfiltered_by_protocol": {
         "ss": 2,
-        "vless": 4,
+        "vless": 3,
         "vmess": 1
       },
-      "unfiltered_published": 7,
+      "unfiltered_published": 6,
       "unfiltered_rename_failures": 0,
       "used_previous_filtered_output": false,
       "used_previous_unfiltered_output": false
     }
   ],
   "totals": {
-    "fetched": 13296,
+    "fetched": 13694,
     "filtered_by_protocol": {
-      "vless": 3754,
-      "vmess": 2268
+      "vless": 4110,
+      "vmess": 2239
     },
-    "filtered_published": 6050,
+    "filtered_published": 6380,
     "rejected_from_filtered": {
-      "invalid_http_header_host": 7,
-      "invalid_reality_missing_fingerprint": 482,
+      "invalid_http_header_host": 5,
+      "invalid_reality_missing_fingerprint": 468,
       "invalid_reality_missing_server_name": 16,
-      "invalid_vision_transport": 4,
-      "invalid_vless_uuid": 69,
-      "invalid_vmess_uuid": 54,
-      "invalid_xhttp_extra": 4,
-      "legacy_vmess_alter_id": 62,
-      "malformed": 2,
-      "not_allowed_security": 877,
-      "not_tls": 3414,
-      "shadowsocks": 1809,
-      "trojan": 366,
+      "invalid_vision_transport": 8,
+      "invalid_vless_uuid": 72,
+      "invalid_vmess_uuid": 56,
+      "invalid_xhttp_extra": 3,
+      "legacy_vmess_alter_id": 63,
+      "malformed": 3,
+      "not_allowed_security": 894,
+      "not_tls": 3444,
+      "shadowsocks": 1815,
+      "trojan": 381,
       "unsupported_verifier_transport": 2
     },
-    "sources_configured": 89,
-    "sources_ok": 80,
+    "sources_configured": 88,
+    "sources_ok": 78,
     "unfiltered_by_protocol": {
-      "ss": 1809,
-      "trojan": 366,
-      "vless": 5295,
-      "vmess": 5826
+      "ss": 1815,
+      "trojan": 381,
+      "vless": 5663,
+      "vmess": 5835
     },
-    "unfiltered_published": 13398,
+    "unfiltered_published": 13796,
     "unfiltered_rename_failures": 0
   }
 }
